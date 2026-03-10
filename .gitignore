@@ -1,0 +1,9 @@
+# Build
+.build/
+
+# Xcode
+xcuserdata/
+DerivedData/
+
+# OS
+.DS_Store
